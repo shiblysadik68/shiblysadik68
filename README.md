@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Shibly Sadik 👋</h1>
+<h1 align="center">Hi there, I'm Sible Sadik 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Python+Developer+%F0%9F%90%8D;Data+Analysis+%7C+Web+Scraping+%7C+Automation;Learning+Web+Development+%F0%9F%9A%80;Always+growing%2C+always+coding!" alt="Typing SVG" />

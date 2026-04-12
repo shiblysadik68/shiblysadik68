@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Shibly Sadik 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Python+Developer+🐍;Data+Analysis+|+Web+Scraping+|+Automation;Learning+Web+Development+🚀;Always+growing%2C+always+coding!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Python+Developer+%F0%9F%90%8D;Data+Analysis+%7C+Web+Scraping+%7C+Automation;Learning+Web+Development+%F0%9F%9A%80;Always+growing%2C+always+coding!" alt="Typing SVG" />
 </p>
 
 ---
@@ -51,20 +51,13 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shiblysadik68&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiblysadik68&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=shiblysadik68&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" height="165"/>
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiblysadik68&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shiblysadik68&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shiblysadik68&theme=tokyonight&no-frame=true&column=7" />
+  <img src="https://streak-stats.demolab.com?user=shiblysadik68&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
